@@ -1,0 +1,73 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import { toast } from "sonner";
+import { Logo } from "@/components/brand/Logo";
+import { Button } from "@/components/ui/Button";
+import { createClient } from "@/lib/supabase/client";
+
+export default function ForgotPasswordPage() {
+  const [email, setEmail] = useState("");
+  const [sent, setSent] = useState(false);
+  const [loading, setLoading] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setLoading(true);
+    try {
+      const supabase = createClient();
+      const { error } = await supabase.auth.resetPasswordForEmail(email, {
+        redirectTo: `${window.location.origin}/reset-password`,
+      });
+      if (error) {
+        toast.error(error.message);
+        return;
+      }
+      setSent(true);
+      toast.success("Password reset email sent.");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  return (
+    <div className="flex min-h-screen flex-col items-center justify-center bg-[#F7F9FC] px-4 py-12">
+      <Link href="/" className="mb-8">
+        <Logo variant="dark" size={36} />
+      </Link>
+      <div className="w-full max-w-md rounded-2xl border border-[#E2E8F0] bg-white p-8 shadow-xs">
+        <h1 className="text-2xl font-semibold text-[#102A43]">Reset your password</h1>
+        <p className="mt-1 text-sm text-[#728096]">
+          Enter your email and we&apos;ll send you a secure recovery link.
+        </p>
+
+        {sent ? (
+          <div className="mt-6 rounded-lg border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-800">
+            Check your inbox for a password reset link from Supabase Auth.
+          </div>
+        ) : (
+          <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@school.edu"
+              className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm focus:border-[#2864A8] focus:bg-white focus:outline-none"
+            />
+            <Button type="submit" variant="navy" size="lg" className="w-full" isLoading={loading}>
+              Send reset link
+            </Button>
+          </form>
+        )}
+
+        <p className="mt-6 text-center text-sm">
+          <Link href="/login" className="text-[#2864A8] hover:underline">
+            Back to sign in
+          </Link>
+        </p>
+      </div>
+    </div>
+  );
+}

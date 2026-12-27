@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "upcycle",
+  "account_id": "92f9a225db30843e51f045549a55017a",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "NEXT_PUBLIC_SUPABASE_URL": "https://ddxuxndirhdtpeoyudfj.supabase.co",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRkeHV4bmRpcmhkdHBlb3l1ZGZqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgxNDU2NTcsImV4cCI6MjExMzcyMTY1N30.VYRCXXDdFnnjP_oldmnnKIJShI-JpOIQuleWBeoYLZ4",
+    "NEXT_PUBLIC_APP_NAME": "UPCYCLE",
+    "NEXT_PUBLIC_CURRENCY": "INR",
+    "NEXT_PUBLIC_CURRENCY_SYMBOL": "₹",
+    "PAYMENT_PROVIDER_MODE": "sandbox",
+    "NEXT_PUBLIC_PAYMENT_LIVE_ENABLED": "false"
+  }
+}
