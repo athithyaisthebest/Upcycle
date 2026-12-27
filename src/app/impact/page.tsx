@@ -33,7 +33,7 @@ const SDGS = [
     summary:
       "Target 12.5 aims to substantially reduce waste generation through prevention, reduction, recycling, and reuse.",
     howUpscycleHelps:
-      "Every completed transaction on UPCYCLE extends the usable lifecycle of an existing physical product â€” electronics, fashion, furniture, books, sports equipment, or hobby gear â€” directly displacing demand for brand-new manufacturing and packaging waste.",
+      "Every completed transaction on UPCYCLE extends the usable lifecycle of an existing physical product — electronics, fashion, furniture, books, sports equipment, or hobby gear — directly displacing demand for brand-new manufacturing and packaging waste.",
   },
   {
     number: "SDG 13",
@@ -73,7 +73,7 @@ const SDGS = [
     summary:
       "Builds cleaner, more resource-efficient, resilient local communities with reduced solid waste.",
     howUpscycleHelps:
-      "Our thrift room turns idle household and campus items into a shared circular resource hub â€” keeping usable goods circulating locally instead of accumulating in storage or entering municipal waste streams.",
+      "Our thrift room turns idle household and campus items into a shared circular resource hub — keeping usable goods circulating locally instead of accumulating in storage or entering municipal waste streams.",
   },
   {
     number: "SDG 17",
@@ -102,10 +102,10 @@ export default function ImpactPage() {
               Background &amp; Sustainability Mission
             </Badge>
             <h1 className="max-w-4xl font-[family-name:var(--font-manrope)] text-3xl font-semibold leading-tight tracking-tight text-[#102A43] sm:text-5xl">
-              Why Recommerce Needs Trust â€” And How UPCYCLE Delivers It.
+              Why Recommerce Needs Trust — And How UPCYCLE Delivers It.
             </h1>
             <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#728096] sm:text-lg">
-              Most pre-loved goods aren&apos;t broken â€” they&apos;re simply stranded. Anonymous
+              Most pre-loved goods aren&apos;t broken — they&apos;re simply stranded. Anonymous
               classifieds suffer from scams, misleading photos, no-shows, and awkward meetups.
               UPCYCLE solves the friction by placing a real, accountable physical thrift room at
               the heart of a modern digital marketplace.

@@ -22,7 +22,7 @@ export default async function CategoriesPage() {
             All Categories
           </h1>
           <p className="mt-2 text-sm text-[#728096]">
-            UPCYCLE supports any permitted physical product â€” electronics, fashion, books,
+            UPCYCLE supports any permitted physical product — electronics, fashion, books,
             furniture, music, sports, art, collectibles and more. Administrators can add new
             categories dynamically without changing code.
           </p>

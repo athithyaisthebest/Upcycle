@@ -10,7 +10,7 @@ export default function HowItWorksPage() {
     {
       icon: Store,
       title: "1. List your item online",
-      text: "Any permitted physical product can be listed. Add real photographs, a clear description, condition, defects, a 1â€“5 self-assessed quality rating, and your asking price. You'll see the exact commission and your net payable immediately.",
+      text: "Any permitted physical product can be listed. Add real photographs, a clear description, condition, defects, a 1–5 self-assessed quality rating, and your asking price. You'll see the exact commission and your net payable immediately.",
     },
     {
       icon: ShieldCheck,
@@ -63,10 +63,10 @@ export default function HowItWorksPage() {
             Example Commission Formula
           </h3>
           <p className="mt-2 text-sm text-[#263746]">
-            If a seller sets an asking price of <strong>â‚¹500</strong> and the category commission
-            rate is <strong>10%</strong>, the platform fee is <strong>â‚¹50</strong>. The buyer pays{" "}
-            <strong>â‚¹550</strong> and the seller&apos;s recorded net payable is{" "}
-            <strong>â‚¹500</strong>. Historical transactions keep their exact commission snapshot even
+            If a seller sets an asking price of <strong>₹500</strong> and the category commission
+            rate is <strong>10%</strong>, the platform fee is <strong>₹50</strong>. The buyer pays{" "}
+            <strong>₹550</strong> and the seller&apos;s recorded net payable is{" "}
+            <strong>₹500</strong>. Historical transactions keep their exact commission snapshot even
             if rates change later.
           </p>
         </div>

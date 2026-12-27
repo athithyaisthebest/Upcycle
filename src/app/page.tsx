@@ -327,7 +327,7 @@ export default async function HomePage() {
                 step: "01",
                 icon: Store,
                 title: "List & Deposit",
-                body: "Sellers list any permitted physical item with real photos, description, and a 1â€“5 self-rating, then deposit it at the thrift room.",
+                body: "Sellers list any permitted physical item with real photos, description, and a 1–5 self-rating, then deposit it at the thrift room.",
               },
               {
                 step: "02",
@@ -381,7 +381,7 @@ export default async function HomePage() {
               </h2>
               <p className="mt-3 max-w-md text-sm leading-relaxed text-[#DCEAF7]/85">
                 Every item passed forward inside our community saves resources, reduces clutter, and
-                makes quality products more accessible â€” backed by physical accountability instead
+                makes quality products more accessible — backed by physical accountability instead
                 of anonymous classifieds.
               </p>
               <Link href="/about" className="mt-6 inline-block">

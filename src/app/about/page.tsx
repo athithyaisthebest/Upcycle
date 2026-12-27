@@ -55,7 +55,7 @@ const PILLARS = [
     icon: Sparkles,
     title: "Universal, Not Niche",
     description:
-      "UPCYCLE welcomes almost any permitted physical item â€” electronics, books, fashion, furniture, music gear, sports equipment, art supplies, and collectibles.",
+      "UPCYCLE welcomes almost any permitted physical item — electronics, books, fashion, furniture, music gear, sports equipment, art supplies, and collectibles.",
   },
   {
     icon: Globe,
@@ -136,7 +136,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F1F6FB]">
                   <img
                     src={person.image}
-                    alt={`${person.name} â€” ${person.role}`}
+                    alt={`${person.name} — ${person.role}`}
                     className="h-full w-full object-cover object-top"
                   />
                   <span className="absolute top-4 left-4 rounded-full bg-[#102A43] px-3 py-1 text-[11px] font-semibold text-white">

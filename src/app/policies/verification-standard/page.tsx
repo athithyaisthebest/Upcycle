@@ -49,12 +49,12 @@ export default function VerificationStandardPage() {
             <div key={n} className="flex items-start justify-between gap-4 rounded-xl border border-[#E2E8F0] bg-white p-4">
               <div>
                 <p className="text-sm font-semibold text-[#102A43]">
-                  {n}/5 â€” {QUALITY_RATING_GUIDE[n].label}
+                  {n}/5 — {QUALITY_RATING_GUIDE[n].label}
                 </p>
                 <p className="mt-0.5 text-xs text-[#728096]">{QUALITY_RATING_GUIDE[n].description}</p>
               </div>
               <span className="rounded-full bg-[#F1F6FB] px-2.5 py-0.5 text-xs font-semibold text-[#2864A8]">
-                {n} â˜…
+                {n} ★
               </span>
             </div>
           ))}

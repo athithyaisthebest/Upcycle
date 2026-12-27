@@ -20,7 +20,7 @@ export default function AdminSettingsPage() {
           <h2 className="text-base font-semibold text-[#102A43]">Existing Supabase Integration</h2>
           <div className="mt-3 space-y-2 text-sm text-[#263746]">
             <p>Project Ref: <code className="rounded bg-[#F1F6FB] px-1.5 py-0.5 font-mono text-xs">{String(health?.supabaseProjectRef || "ddxuxndirhdtpeoyudfj")}</code></p>
-            <p>Connection: <Badge tone={health?.supabaseConnected ? "green" : "amber"}>{health?.supabaseConnected ? "Connected" : "Checkingâ€¦"}</Badge></p>
+            <p>Connection: <Badge tone={health?.supabaseConnected ? "green" : "amber"}>{health?.supabaseConnected ? "Connected" : "Checking…"}</Badge></p>
             <p>UPCYCLE Migrations: <Badge tone={health?.migrationsApplied ? "green" : "amber"}>{health?.migrationsApplied ? "Applied" : "Pending SQL execution"}</Badge></p>
             <p>Service Role Key: <Badge tone={health?.hasServiceRoleKey ? "green" : "amber"}>{health?.hasServiceRoleKey ? "Configured server-side" : "Not configured in .env.local"}</Badge></p>
           </div>

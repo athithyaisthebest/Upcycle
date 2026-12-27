@@ -263,7 +263,7 @@ export default function NewListingPage() {
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
                 <label className="mb-1.5 block text-xs font-medium text-[#263746]">Brand</label>
-                <input value={brand} onChange={(e) => setBrand(e.target.value)} placeholder="Sony, Levi's, Fenderâ€¦" className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm" />
+                <input value={brand} onChange={(e) => setBrand(e.target.value)} placeholder="Sony, Levi's, Fender…" className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm" />
               </div>
               <div>
                 <label className="mb-1.5 block text-xs font-medium text-[#263746]">Model</label>
@@ -303,7 +303,7 @@ export default function NewListingPage() {
                         onChange={(e) => setAttrValues((p) => ({ ...p, [attr.id]: e.target.value }))}
                         className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm"
                       >
-                        <option value="">Selectâ€¦</option>
+                        <option value="">Select…</option>
                         {(attr.options || []).map((opt) => (
                           <option key={opt} value={opt}>{opt}</option>
                         ))}
@@ -314,7 +314,7 @@ export default function NewListingPage() {
                         onChange={(e) => setAttrValues((p) => ({ ...p, [attr.id]: e.target.value }))}
                         className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm"
                       >
-                        <option value="">Selectâ€¦</option>
+                        <option value="">Select…</option>
                         <option value="Yes">Yes</option>
                         <option value="No">No</option>
                       </select>
@@ -357,7 +357,7 @@ export default function NewListingPage() {
 
         {step === 3 && (
           <div className="space-y-4">
-            <h2 className="text-lg font-semibold text-[#102A43]">Seller Quality Rating (1â€“5) *</h2>
+            <h2 className="text-lg font-semibold text-[#102A43]">Seller Quality Rating (1–5) *</h2>
             <p className="text-xs text-[#728096]">
               This is your honest self-assessment. It is stored and displayed separately from the
               independent UPCYCLE verifier&apos;s rating.
@@ -377,7 +377,7 @@ export default function NewListingPage() {
                   <div>
                     <p className="flex items-center gap-1.5 text-sm font-semibold text-[#102A43]">
                       <Star className="h-4 w-4 fill-[#2864A8] text-[#2864A8]" />
-                      {n}/5 â€” {QUALITY_RATING_GUIDE[n].label}
+                      {n}/5 — {QUALITY_RATING_GUIDE[n].label}
                     </p>
                     <p className="mt-0.5 text-xs text-[#728096]">{QUALITY_RATING_GUIDE[n].description}</p>
                   </div>
@@ -397,7 +397,7 @@ export default function NewListingPage() {
             <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-[#DCEAF7] bg-[#F7F9FC] p-10 text-center hover:border-[#2864A8]">
               <UploadCloud className="mb-2 h-8 w-8 text-[#2864A8]" />
               <span className="text-sm font-medium text-[#102A43]">
-                {uploading ? "Uploading to Supabase Storageâ€¦" : "Click to upload photos"}
+                {uploading ? "Uploading to Supabase Storage…" : "Click to upload photos"}
               </span>
               <input
                 type="file"
@@ -458,7 +458,7 @@ export default function NewListingPage() {
             </div>
             <div>
               <label className="mb-1.5 block text-xs font-medium text-[#263746]">Accessories included</label>
-              <input value={accessories} onChange={(e) => setAccessories(e.target.value)} placeholder="Charger, original box, carry pouchâ€¦" className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm" />
+              <input value={accessories} onChange={(e) => setAccessories(e.target.value)} placeholder="Charger, original box, carry pouch…" className="h-10 w-full rounded-lg border border-[#E2E8F0] bg-[#F7F9FC] px-3 text-sm" />
             </div>
           </div>
         )}
@@ -467,7 +467,7 @@ export default function NewListingPage() {
           <div className="space-y-5">
             <h2 className="text-lg font-semibold text-[#102A43]">Pricing & Commission Preview</h2>
             <div>
-              <label className="mb-1.5 block text-xs font-medium text-[#263746]">Your Asking Price (â‚¹) *</label>
+              <label className="mb-1.5 block text-xs font-medium text-[#263746]">Your Asking Price (₹) *</label>
               <input
                 type="number"
                 min={1}
@@ -516,8 +516,8 @@ export default function NewListingPage() {
               <ShieldCheck className="h-5 w-5 text-[#2864A8]" /> Review & Submit
             </h2>
             <div className="grid gap-4 rounded-xl border border-[#E2E8F0] bg-[#F7F9FC] p-5 text-sm sm:grid-cols-2">
-              <div><span className="text-[#728096]">Title:</span> <strong>{title || "â€”"}</strong></div>
-              <div><span className="text-[#728096]">Category:</span> <strong>{activeCategory?.name || "â€”"}</strong></div>
+              <div><span className="text-[#728096]">Title:</span> <strong>{title || "—"}</strong></div>
+              <div><span className="text-[#728096]">Category:</span> <strong>{activeCategory?.name || "—"}</strong></div>
               <div><span className="text-[#728096]">Condition:</span> <strong>{CONDITION_LABELS[condition]}</strong></div>
               <div><span className="text-[#728096]">Seller Rating:</span> <strong>{sellerRating}/5</strong></div>
               <div><span className="text-[#728096]">Photos uploaded:</span> <strong>{images.length}</strong></div>

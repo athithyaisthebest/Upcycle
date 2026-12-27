@@ -21,7 +21,7 @@ const manrope = Manrope({
 
 export const metadata: Metadata = {
   title: {
-    default: "UPCYCLE â€” Good Things Deserve Another Life",
+    default: "UPCYCLE — Good Things Deserve Another Life",
     template: "%s | UPCYCLE",
   },
   description:

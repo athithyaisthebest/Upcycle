@@ -12,7 +12,7 @@ export default function CommunityGuidelinesPage() {
   const rules = [
     {
       title: "Be Honest in Descriptions & Ratings",
-      text: "Photograph actual items clearly under good lighting, disclose scratches or missing parts, and select the 1â€“5 self-rating that best reflects real condition.",
+      text: "Photograph actual items clearly under good lighting, disclose scratches or missing parts, and select the 1–5 self-rating that best reflects real condition.",
     },
     {
       title: "Respect the Thrift Room & Reservations",
@@ -24,7 +24,7 @@ export default function CommunityGuidelinesPage() {
     },
     {
       title: "Keep Interactions Safe & Accountable",
-      text: "All handovers and settlements run through the approved thrift room and recorded platform workflows â€” no unverified side deals.",
+      text: "All handovers and settlements run through the approved thrift room and recorded platform workflows — no unverified side deals.",
     },
     {
       title: "Report Concerns Promptly",

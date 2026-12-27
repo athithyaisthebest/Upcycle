@@ -64,7 +64,7 @@ export function Navbar() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "text-sm font-medium transition-colors hover:text-[#2864A8]",
+                  "whitespace-nowrap text-sm font-medium transition-colors hover:text-[#2864A8]",
                   active ? "text-[#102A43]" : "text-[#728096]"
                 )}
               >
@@ -194,7 +194,7 @@ export function Navbar() {
           ) : (
             <Link
               href="/login"
-              className="hidden h-9 items-center rounded-lg bg-[#102A43] px-4 text-sm font-medium text-white transition-colors hover:bg-[#163A5F] sm:inline-flex"
+              className="hidden h-9 items-center whitespace-nowrap rounded-lg bg-[#102A43] px-4 text-sm font-medium text-white transition-colors hover:bg-[#163A5F] sm:inline-flex"
             >
               Sign in
             </Link>

@@ -6,11 +6,11 @@ export default function HelpPage() {
   const faqs = [
     {
       q: "What items can I sell on UPCYCLE?",
-      a: "Almost any permitted physical item in usable condition â€” electronics, clothing, books, furniture, musical instruments, sports gear, collectibles, kitchen items, and hobbies. Prohibited items (weapons, alcohol, vapes, counterfeit goods, digital courses, etc.) are strictly disallowed.",
+      a: "Almost any permitted physical item in usable condition — electronics, clothing, books, furniture, musical instruments, sports gear, collectibles, kitchen items, and hobbies. Prohibited items (weapons, alcohol, vapes, counterfeit goods, digital courses, etc.) are strictly disallowed.",
     },
     {
       q: "What is the difference between Seller Assessed and Physically Verified?",
-      a: "When listing, the seller gives an honest 1â€“5 self-rating. When the item arrives at the thrift room, an operator independently checks it and records a separate verification assessment. Both are displayed side by side.",
+      a: "When listing, the seller gives an honest 1–5 self-rating. When the item arrives at the thrift room, an operator independently checks it and records a separate verification assessment. Both are displayed side by side.",
     },
     {
       q: "How does Request to Pay in Person work?",

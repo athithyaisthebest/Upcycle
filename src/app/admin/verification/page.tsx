@@ -144,7 +144,7 @@ export default function AdminVerificationPage() {
                 </div>
                 <p className="mt-1 font-semibold text-[#102A43]">{p.title}</p>
                 <p className="mt-0.5 text-xs text-[#728096]">
-                  Seller rating: {p.seller_quality_rating}/5 Â· Asking {formatCurrency(p.asking_price)}
+                  Seller rating: {p.seller_quality_rating}/5 · Asking {formatCurrency(p.asking_price)}
                 </p>
               </button>
             ))
@@ -195,7 +195,7 @@ export default function AdminVerificationPage() {
 
               <div>
                 <label className="mb-1.5 block text-xs font-medium text-[#263746]">Verification Notes</label>
-                <textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} className="w-full rounded-lg border border-[#E2E8F0] p-3 text-sm" placeholder="Record condition checks, defects observed, accessories verifiedâ€¦" />
+                <textarea rows={3} value={notes} onChange={(e) => setNotes(e.target.value)} className="w-full rounded-lg border border-[#E2E8F0] p-3 text-sm" placeholder="Record condition checks, defects observed, accessories verified…" />
               </div>
 
               <div className="flex gap-3">
