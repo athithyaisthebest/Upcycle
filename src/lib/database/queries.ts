@@ -52,8 +52,8 @@ export async function getMarketplaceProducts(params?: {
     if (params?.uniqueOnly) query = query.eq("is_unique_find", true);
     if (params?.condition) query = query.eq("condition_declared", params.condition);
     if (params?.minRating) query = query.gte("seller_quality_rating", params.minRating);
-    if (params?.minPrice !== undefined) query = query.gte("asking_price", params.minPrice);
-    if (params?.maxPrice !== undefined) query = query.lte("asking_price", params.maxPrice);
+    if (params?.minPrice !== undefined) query = query.gte("display_price", params.minPrice);
+    if (params?.maxPrice !== undefined) query = query.lte("display_price", params.maxPrice);
     if (params?.verifiedOnly) {
       query = query.in("verification_status", ["approved", "approved_with_corrections"]);
     }
@@ -110,7 +110,8 @@ export async function getProductBySlug(slug: string): Promise<Product | null> {
         *,
         category:upscycle_categories(id, name, slug, icon_name, default_commission_rate),
         images:upscycle_product_images(id, storage_path, public_url, alt_text, sort_order, is_primary, is_verifier_photo),
-        attributes:upscycle_product_attributes(attribute_name, attribute_value)
+        attributes:upscycle_product_attributes(attribute_name, attribute_value),
+        assessments:upscycle_product_condition_assessments(assessor_type, rating, condition_label, defects, notes, created_at)
       `)
       .eq("slug", slug)
       .maybeSingle();

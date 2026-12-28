@@ -90,7 +90,17 @@ export interface ProductImage {
   is_verifier_photo: boolean;
 }
 
+export interface ConditionAssessment {
+  assessor_type: "seller" | "verifier";
+  rating: number;
+  condition_label: ConditionDeclared;
+  defects: string[];
+  notes: string;
+  created_at: string;
+}
+
 export interface Product {
+  assessments?: ConditionAssessment[];
   id: string;
   school_id: string | null;
   seller_id: string;
@@ -214,6 +224,15 @@ export const CONDITION_LABELS: Record<ConditionDeclared, string> = {
   fair: "Fair",
   poor: "Poor",
 };
+
+export const DEFECT_OPTIONS = [
+  "Minor scratches",
+  "Visible wear",
+  "Missing accessories/parts",
+  "Cosmetic dent or mark",
+  "Functional quirk",
+  "Packaging worn/missing",
+];
 
 export const QUALITY_RATING_GUIDE: Record<number, { label: string; description: string }> = {
   5: { label: "Excellent", description: "Virtually untouched, flawless finish, works perfectly." },

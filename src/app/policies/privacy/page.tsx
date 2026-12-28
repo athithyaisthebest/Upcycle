@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Badge } from "@/components/ui/Badge";
@@ -11,7 +11,7 @@ export const metadata = {
 const SECTIONS = [
   {
     title: "1. Who We Are",
-    body: "UPCYCLE is a private community recommerce marketplace founded by Saikrish Karthikeyan (Sole Founder & CEO) and managed with Athithya A (Manager & CMO). We operate with strict privacy-by-design safeguards suited for school and youth-accessible communities.",
+    body: "UPCYCLE is a private community recommerce marketplace run by Saikrish Karthikeyan (CEO). We operate with strict privacy-by-design safeguards suited for school and youth-accessible communities.",
   },
   {
     title: "2. Information We Collect",
@@ -41,18 +41,18 @@ const SECTIONS = [
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="flex min-h-screen flex-col bg-[#F7F9FC]">
+    <div className="flex min-h-screen flex-col bg-bg">
       <Navbar />
       <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-14 sm:px-6 lg:px-8">
         <Badge tone="blue" className="mb-3">Legal Documentation</Badge>
-        <h1 className="text-3xl font-semibold text-[#102A43] sm:text-4xl">Privacy Policy</h1>
-        <p className="mt-2 text-xs text-[#728096]">Last updated: December 27, 2026</p>
+        <h1 className="page-title">Privacy Policy</h1>
+        <p className="mt-2 text-xs text-ink-muted">Last updated: December 27, 2026</p>
 
         <div className="mt-8 space-y-5">
           {SECTIONS.map((s) => (
-            <section key={s.title} className="rounded-xl border border-[#E2E8F0] bg-white p-6">
-              <h2 className="text-base font-semibold text-[#102A43]">{s.title}</h2>
-              <p className="mt-2 text-sm leading-relaxed text-[#263746]">{s.body}</p>
+            <section key={s.title} className="rounded-xl border border-line bg-surface p-6">
+              <h2 className="text-base font-semibold text-heading">{s.title}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-ink">{s.body}</p>
             </section>
           ))}
         </div>
