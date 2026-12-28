@@ -1,0 +1,10 @@
+﻿<svg width="208" height="40" viewBox="0 0 208 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UPCYCLE">
+  <g transform="translate(0, 2)">
+    <rect width="36" height="36" rx="9" fill="#102A43"/>
+    <path d="M10.5 10.5V19C10.5 23.1421 13.8579 26.5 18 26.5C22.1421 26.5 25.5 23.1421 25.5 19V15.5" stroke="#DCEAF7" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M22.2 10.5H25.5V13.8" stroke="#477EBA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M14.7 10.5V18.4C14.7 20.4435 16.3565 22.1 18.4 22.1C20.4435 22.1 22.1 20.4435 22.1 18.4" stroke="#477EBA" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="18" cy="10.5" r="1.7" fill="#FFFFFF"/>
+  </g>
+  <text x="48" y="27" font-family="Manrope, Inter, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="0.06em" fill="#102A43">UPCYCLE</text>
+</svg>

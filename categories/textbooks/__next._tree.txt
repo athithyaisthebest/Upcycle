@@ -1,0 +1,6 @@
+:HL["/Upcycle/_next/static/chunks/2ptlw7v700k0e.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"textbooks","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"categories","h":262208,"c":"$Q2"}]]
+0:{"b":"rr8Fl8axID4TSx0ojdUgZ","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
